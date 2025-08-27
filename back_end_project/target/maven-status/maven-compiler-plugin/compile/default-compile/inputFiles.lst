@@ -1,0 +1,13 @@
+G:\back_end_project\src\main\java\org\example\controller\TaskController.java
+G:\back_end_project\src\main\java\org\example\controller\UserController.java
+G:\back_end_project\src\main\java\org\example\dto\TaskRequestDTO.java
+G:\back_end_project\src\main\java\org\example\dto\TaskResponseDTO.java
+G:\back_end_project\src\main\java\org\example\Main.java
+G:\back_end_project\src\main\java\org\example\model\Task.java
+G:\back_end_project\src\main\java\org\example\model\User.java
+G:\back_end_project\src\main\java\org\example\repository\TaskRepository.java
+G:\back_end_project\src\main\java\org\example\repository\UserRepository.java
+G:\back_end_project\src\main\java\org\example\service\TaskService.java
+G:\back_end_project\src\main\java\org\example\service\TaskServiceImpl.java
+G:\back_end_project\src\main\java\org\example\service\UserService.java
+G:\back_end_project\src\main\java\org\example\service\UserServiceImpl.java

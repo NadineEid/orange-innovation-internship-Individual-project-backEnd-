@@ -1,0 +1,14 @@
+org\example\service\TaskServiceImpl.class
+org\example\controller\TaskController.class
+org\example\model\User.class
+org\example\model\Task$Status.class
+org\example\service\TaskService.class
+org\example\controller\UserController.class
+org\example\service\UserServiceImpl.class
+org\example\repository\TaskRepository.class
+org\example\dto\TaskResponseDTO.class
+org\example\model\Task.class
+org\example\repository\UserRepository.class
+org\example\Main.class
+org\example\dto\TaskRequestDTO.class
+org\example\service\UserService.class
